@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ХВОЯ &amp; ПЛЁС — Загородная база отдыха на Волге · Самара</title>
+  <meta name="description" content="ХВОЯ & ПЛЁС — база отдыха в сосновом бору на берегу Волги с видом на Жигулёвские ворота (35 минут от Самары). Онлайн-бронирование домиков, шале с купелью и бани с чаном." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Плавающая капсульная шапка -->
+  <header class="floating-header-wrap">
+    <div class="container">
+      <div class="header-capsule">
+        <a href="#top" class="brand" aria-label="ХВОЯ & ПЛЁС — На главную">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none">
+              <path d="M14 4L7 13H10.8L6 20H22L17.2 13H21L14 4Z" fill="#E8F1EB" />
+              <rect x="12.7" y="20" width="2.6" height="4.5" rx="1" fill="#D27D3E" />
+            </svg>
+          </span>
+          <span class="brand-copy">
+            <span class="brand-name">ХВОЯ &amp; ПЛЁС</span>
+            <span class="brand-sub">Сосновый бор на Волге · Самара</span>
+          </span>
+        </a>
+
+        <nav class="pill-nav" aria-label="Навигация по сайту">
+          <a href="#cabins" class="pill-nav-link">Домики</a>
+          <a href="#activities" class="pill-nav-link">Территория и СПА</a>
+          <a href="#booking" class="pill-nav-link">Бронирование</a>
+          <a href="#location" class="pill-nav-link">Маршрут</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="btn btn-soft btn-sm" id="openBookingsDrawerBtn">
+            <span>Мои брони</span>
+            <span class="counter-pill" id="myBookingsCount">0</span>
+          </button>
+          <a href="#booking" class="btn btn-amber btn-sm">Выбрать даты</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Главный Bento-экран -->
+    <section class="hero-bento-section">
+      <div class="container">
+        <div class="hero-bento-grid">
+          <!-- Главная лесная карточка с панорамной иллюстрацией -->
+          <div class="hero-forest-card">
+            <div class="hero-forest-content">
+              <div class="location-pill">
+                <span class="live-dot"></span>
+                <span>Самарская Лука · п. Волжский · 35 минут от центра Самары</span>
+              </div>
+
+              <h1 class="hero-title">
+                Тишина вековых сосен,<br />
+                панорама Жигулей<br />
+                <span>и тёплый свет камина.</span>
+              </h1>
+
+              <p class="hero-lead">
+                Камерный загородный эко-парк на первой береговой линии Волги.
+                Уединённые А-фреймы, скандинавские барнхаусы с сауной, шале с горячей купелью фурако и баня на дровах у собственного пирса.
+              </p>
+
+              <div class="hero-cta-group">
+                <a href="#booking" class="btn btn-amber btn-lg">Забронировать отдых →</a>
+                <a href="#cabins" class="btn btn-glass btn-lg">Смотреть все домики</a>
+              </div>
+            </div>
+
+            <!-- Векторная пейзажная иллюстрация: Жигулёвские ворота, Волга, сосны и светящийся А-фрейм -->
+            <div class="hero-scenic-art" aria-hidden="true">
+              <svg viewBox="0 0 760 220" preserveAspectRatio="xMidYMid slice" class="scenic-svg">
+                <defs>
+                  <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#132A21" />
+                    <stop offset="100%" stop-color="#1E4133" />
+                  </linearGradient>
+                  <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#18372B" />
+                    <stop offset="100%" stop-color="#0F231B" />
+                  </linearGradient>
+                </defs>
+                <rect width="760" height="220" fill="url(#skyGrad)" />
+
+                <!-- Луна и вечерние звёзды над Жигулями -->
+                <circle cx="620" cy="48" r="18" fill="#F3DFC1" opacity="0.9" />
+                <circle cx="620" cy="48" r="32" fill="#F3DFC1" opacity="0.08" />
+                <circle cx="180" cy="36" r="1.5" fill="#DCE9E0" opacity="0.6" />
+                <circle cx="310" cy="24" r="1.5" fill="#DCE9E0" opacity="0.5" />
+                <circle cx="470" cy="40" r="1.8" fill="#DCE9E0" opacity="0.7" />
+
+                <!-- Силуэты Жигулёвских гор (Жигулёвские ворота) -->
+                <path d="M0 142 L95 96 L210 128 L330 82 L440 135 L535 90 L665 122 L760 98 L760 148 L0 148 Z" fill="#234B3B" opacity="0.75" />
+                <path d="M0 148 L140 112 L270 142 L420 105 L575 138 L760 114 L760 152 L0 152 Z" fill="#1A3A2D" />
+
+                <!-- Гладь реки Волги -->
+                <rect x="0" y="148" width="760" height="72" fill="url(#waterGrad)" />
+
+                <!-- Береговой мыс с соснами и тёплым домиком А-фрейм -->
+                <path d="M0 136 Q190 132 340 158 L0 166 Z" fill="#0E2119" />
+
+                <!-- Силуэты сосен на берегу -->
+                <path d="M44 82 L28 112 H37 L24 138 H64 L51 112 H60 Z" fill="#0B1B14" />
+                <path d="M88 68 L68 104 H79 L64 138 H112 L97 104 H108 Z" fill="#0D1E17" />
+                <path d="M236 86 L220 115 H228 L216 144 H256 L244 115 H252 Z" fill="#0B1B14" />
+
+                <!-- Уютный А-фрейм с тёплым янтарным светом окон -->
+                <path d="M162 88 L124 146 H200 Z" fill="#172A22" stroke="#2D4F40" stroke-width="1.5" />
+                <path d="M162 98 L136 142 H188 Z" fill="#E3934F" opacity="0.92" />
+                <line x1="162" y1="98" x2="162" y2="142" stroke="#172A22" stroke-width="2" />
+                <line x1="145" y1="124" x2="179" y2="124" stroke="#172A22" stroke-width="2" />
+
+                <!-- Тёплые блики на воде Волги от домика и луны -->
+                <rect x="144" y="162" width="36" height="2.5" rx="1.2" fill="#E3934F" opacity="0.65" />
+                <rect x="150" y="172" width="24" height="2" rx="1" fill="#E3934F" opacity="0.45" />
+                <rect x="155" y="181" width="14" height="2" rx="1" fill="#E3934F" opacity="0.28" />
+
+                <rect x="604" y="158" width="34" height="2" rx="1" fill="#F3DFC1" opacity="0.45" />
+                <rect x="610" y="168" width="22" height="2" rx="1" fill="#F3DFC1" opacity="0.3" />
+                <rect x="420" y="165" width="60" height="1.5" rx="0.7" fill="#325E4C" opacity="0.55" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Правая колонка Bento-виджетов -->
+          <div class="hero-side-stack">
+            <div class="bento-widget widget-white">
+              <div class="widget-head">
+                <span class="widget-tag">ПАСПОРТ ЛОКАЦИИ</span>
+                <span class="widget-coords">53.42° N · 50.14° E</span>
+              </div>
+              <div class="widget-stats-grid">
+                <div class="w-stat">
+                  <strong>6 Га</strong>
+                  <span>частного соснового бора у воды</span>
+                </div>
+                <div class="w-stat">
+                  <strong>35 мин</strong>
+                  <span>на авто от центра Самары</span>
+                </div>
+                <div class="w-stat">
+                  <strong>15:00</strong>
+                  <span>стандартный заезд (выезд до 12:00)</span>
+                </div>
+                <div class="w-stat">
+                  <strong>Круглый год</strong>
+                  <span>тёплые полы, камины и купели</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bento-widget widget-sage">
+              <span class="widget-tag tag-forest">СПА ПОД ОТКРЫТЫМ НЕБОМ</span>
+              <h2 class="widget-title">Кедровая баня и сибирский чан 40°C</h2>
+              <p class="widget-text">
+                Горячая вода с ветвями пихты и грейпфрутом на самом берегу Волги. Доступно как к проживанию, так и отдельным 4-часовым ретритом.
+              </p>
+            </div>
+
+            <div class="bento-widget widget-sand">
+              <div class="sand-row">
+                <div>
+                  <span class="widget-tag tag-amber">СЛУЖБА ЗАБОТЫ О ГОСТЯХ</span>
+                  <a href="tel:+78462551490" class="sand-phone">+7 (846) 255-14-90</a>
+                  <span class="sand-sub">Ежедневно 08:00–23:00 · Dog-friendly</span>
+                </div>
+                <a href="#booking" class="circle-arrow-btn" aria-label="Перейти к бронированию">→</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Раздел: Домики и форматы размещения -->
+    <section id="cabins" class="section-space">
+      <div class="container">
+        <div class="section-top-bar">
+          <div>
+            <span class="eyebrow-pill">ПРОЖИВАНИЕ И ДНЕВНОЙ СПА</span>
+            <h2 class="section-heading">Домики в соснах и у кромки Волги</h2>
+          </div>
+
+          <div class="pill-filters" id="cabinFilterBar" role="tablist" aria-label="Фильтр форматов отдыха">
+            <button type="button" class="filter-pill is-active" data-category="all">Все форматы</button>
+            <button type="button" class="filter-pill" data-category="couples">Для двоих</button>
+            <button type="button" class="filter-pill" data-category="family">Семейные дома</button>
+            <button type="button" class="filter-pill" data-category="company">Для компании</button>
+            <button type="button" class="filter-pill" data-category="spa">Баня и чан</button>
+          </div>
+        </div>
+
+        <div class="cabins-bento-grid" id="cabinsShowcaseGrid" aria-live="polite">
+          <!-- Карточки домиков генерируются из каталога -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Раздел: Территория и впечатления (Bento-мозаика) -->
+    <section id="activities" class="section-space section-sage-tint">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow-pill">АТМОСФЕРА ОТДЫХА</span>
+          <h2 class="section-heading">Чем заняться в «ХВОЯ &amp; ПЛЁС»</h2>
+          <p class="section-subtitle">
+            Пространство спроектировано так, чтобы соседи не пересекались взглядами: между домами сохранены взрослые сосны и природный рельеф берега.
+          </p>
+        </div>
+
+        <div class="experience-bento">
+          <article class="exp-card exp-wide exp-dark">
+            <span class="exp-badge">ВОЛГА И ЖИГУЛИ</span>
+            <h3 class="exp-title">Собственный пирс, вёсельные лодки и утренние SUP-маршруты</h3>
+            <p class="exp-desc">
+              Тихая заводь без сильного течения прямо перед базой. В тёплый сезон — прогулки на SUP-бордах на рассвете с видом на гору Тип-Тяв и Серную гору, зимой — заснеженный простор и тёплая видовая купель на берегу.
+            </p>
+          </article>
+
+          <article class="exp-card">
+            <span class="exp-badge">ЖИВОЙ ОГОНЬ</span>
+            <h3 class="exp-title">Костровые чаши и гриль Weber у каждого дома</h3>
+            <p class="exp-desc">
+              Индивидуальная освещённая терраса с креслами Адирондак, грилем и запасом сухих берёзовых дров для уютных вечеров.
+            </p>
+          </article>
+
+          <article class="exp-card">
+            <span class="exp-badge">ГАСТРОНОМИЯ</span>
+            <h3 class="exp-title">Фермерские завтраки в корзине к 09:30</h3>
+            <p class="exp-desc">
+              Тёплые сырники, ремесленный хлеб, фермерские сыры Самарской Луки, ягоды и свежезаваренный травяной сбор прямо к двери домика.
+            </p>
+          </article>
+
+          <article class="exp-card exp-wide exp-warm">
+            <span class="exp-badge">ЛЕСНЫЕ МАРШРУТЫ</span>
+            <h3 class="exp-title">Хвойные тропы Царевщины и смотровая на слияние Сока и Волги</h3>
+            <p class="exp-desc">
+              Прогулочные деревянные настилы с мягкой вечерней подсветкой по территории бора, веломаршруты и чистый фитонцидный воздух вдали от городских трасс.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Раздел: Система онлайн-бронирования -->
+    <section id="booking" class="section-space">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow-pill">ОНЛАЙН-БРОНИРОВАНИЕ</span>
+          <h2 class="section-heading">Выберите домик, даты заезда и опции отдыха</h2>
+          <p class="section-subtitle">
+            Календарь синхронизируется в реальном времени: выберите свободные сутки (или 4-часовой сеанс для банного комплекса), укажите число гостей и желаемые дополнения.
+          </p>
+        </div>
+
+        <!-- Ваучер успешного бронирования -->
+        <div class="voucher-card is-hidden" id="bookingSuccessPanel" role="status" aria-live="polite">
+          <div class="voucher-head">
+            <div>
+              <span class="voucher-kicker">БРОНИРОВАНИЕ ПОДТВЕРЖДЕНО · ХВОЯ &amp; ПЛЁС</span>
+              <h3 class="voucher-title">Электронный ваучер <span id="confirmedCode">PL-0000</span></h3>
+            </div>
+            <span class="voucher-status">● ЖДЁМ ВАС В ГОСТИ</span>
+          </div>
+
+          <div class="voucher-grid" id="confirmedDetailsGrid">
+            <!-- Заполняется после бронирования -->
+          </div>
+
+          <div class="voucher-actions">
+            <button type="button" class="btn btn-forest" id="newBookingResetBtn">Оформить ещё одну бронь</button>
+            <button type="button" class="btn btn-soft" id="viewAllBookingsFromTicketBtn">Открыть мои брони</button>
+          </div>
+        </div>
+
+        <!-- Рабочая студия бронирования -->
+        <div class="booking-studio-grid" id="bookingConfigurator">
+          <div class="booking-controls-col">
+            <!-- Блок 1: Выбор дома -->
+            <div class="bento-step-card">
+              <div class="bento-step-head">
+                <span class="step-num-pill">1</span>
+                <div>
+                  <h3 class="bento-step-title">Размещение или банный дом</h3>
+                  <p class="bento-step-sub">Выберите коттедж для проживания или дневной СПА-сеанс</p>
+                </div>
+              </div>
+
+              <div class="cabin-selector-grid" id="bookingCabinsGrid">
+                <!-- Заполняется через JS -->
+              </div>
+            </div>
+
+            <!-- Блок 2: Календарь дат, ночи / сеанс и число гостей -->
+            <div class="bento-step-card">
+              <div class="bento-step-head">
+                <span class="step-num-pill">2</span>
+                <div>
+                  <h3 class="bento-step-title" id="step2DynamicTitle">Дата заезда, длительность и гости</h3>
+                  <p class="bento-step-sub">Нажмите на день заезда в календаре ближайших 14 дней</p>
+                </div>
+              </div>
+
+              <div class="calendar-legend">
+                <span><i class="dot-swatch sw-free"></i> Свободно</span>
+                <span><i class="dot-swatch sw-range"></i> Ваш период отдыха</span>
+                <span><i class="dot-swatch sw-busy"></i> Занято</span>
+              </div>
+
+              <div class="resort-calendar-grid" id="bookingDatesStrip" role="listbox" aria-label="Календарь доступности">
+                <!-- 14 дней с подсветкой диапазона ночей -->
+              </div>
+
+              <div class="stay-params-grid">
+                <!-- Переключатель ночей (скрывается для дневной бани) -->
+                <div class="param-block" id="nightsParamBlock">
+                  <span class="param-label">КОЛИЧЕСТВО НОЧЕЙ</span>
+                  <div class="pills-row" id="nightsPillsRow">
+                    <button type="button" class="choice-pill" data-nights="1">1 ночь</button>
+                    <button type="button" class="choice-pill is-active" data-nights="2">2 ночи</button>
+                    <button type="button" class="choice-pill" data-nights="3">3 ночи</button>
+                    <button type="button" class="choice-pill" data-nights="4">4 ночи</button>
+                    <button type="button" class="choice-pill" data-nights="5">5 ночей</button>
+                  </div>
+                </div>
+
+                <!-- Время заезда или сеанс бани -->
+                <div class="param-block">
+                  <span class="param-label" id="slotParamLabel">ВРЕМЯ ЗАЕЗДА (SAMT)</span>
+                  <div class="pills-row" id="arrivalSlotsRow">
+                    <!-- Динамические слоты времени -->
+                  </div>
+                </div>
+
+                <!-- Количество гостей -->
+                <div class="param-block">
+                  <span class="param-label" id="guestsParamLabel">КОЛИЧЕСТВО ГОСТЕЙ</span>
+                  <div class="pills-row" id="guestsPillsRow">
+                    <!-- Генерируется по вместимости выбранного домика -->
+                  </div>
+                </div>
+              </div>
+
+              <div class="range-warning is-hidden" id="rangeConflictNotice"></div>
+            </div>
+
+            <!-- Блок 3: Дополнительные впечатления -->
+            <div class="bento-step-card">
+              <div class="bento-step-head">
+                <span class="step-num-pill">3</span>
+                <div>
+                  <h3 class="bento-step-title">Дополнения к вашему отдыху</h3>
+                  <p class="bento-step-sub">Подготовим всё к моменту вашего приезда</p>
+                </div>
+              </div>
+
+              <div class="addons-grid" id="bookingAddonsGrid">
+                <!-- Генерируется из каталога -->
+              </div>
+            </div>
+
+            <!-- Блок 4: Контактные данные гостя -->
+            <div class="bento-step-card">
+              <div class="bento-step-head">
+                <span class="step-num-pill">4</span>
+                <div>
+                  <h3 class="bento-step-title">Данные гостя</h3>
+                  <p class="bento-step-sub">Отправим схему проезда и код въезда на территорию</p>
+                </div>
+              </div>
+
+              <form id="bookingForm" class="resort-form" novalidate>
+                <div class="form-two-cols">
+                  <div class="input-wrap">
+                    <label for="clientNameInput" class="input-label">ИМЯ И ФАМИЛИЯ *</label>
+                    <input
+                      type="text"
+                      id="clientNameInput"
+                      class="text-field"
+                      placeholder="Например, Дмитрий Соколов"
+                      autocomplete="name"
+                      required
+                    />
+                  </div>
+
+                  <div class="input-wrap">
+                    <label for="clientPhoneInput" class="input-label">ТЕЛЕФОН ДЛЯ СВЯЗИ *</label>
+                    <input
+                      type="tel"
+                      id="clientPhoneInput"
+                      class="text-field"
+                      placeholder="+7 (846) ___-__-__"
+                      autocomplete="tel"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="input-wrap">
+                  <label for="clientCommentInput" class="input-label">КОММЕНТАРИЙ К ЗАЕЗДУ (НЕОБЯЗАТЕЛЬНО)</label>
+                  <textarea
+                    id="clientCommentInput"
+                    class="text-field textarea-field"
+                    rows="2"
+                    placeholder="Например: нужна детская кроватка, приедем к 19:00 или отмечаем годовщину"
+                  ></textarea>
+                </div>
+
+                <div class="form-alert is-hidden" id="bookingErrorBox" role="alert"></div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Правая плавающая карточка сводки (в хвойном цвете) -->
+          <aside class="booking-receipt-col" aria-label="Сводка вашего бронирования">
+            <div class="forest-receipt-card">
+              <div class="receipt-head">
+                <span class="receipt-badge">ВАШ ЗАГОРОДНЫЙ ОТДЫХ</span>
+                <h3 class="receipt-cabin-name" id="sumCabinTitle">—</h3>
+                <span class="receipt-zone" id="sumCabinZone">—</span>
+              </div>
+
+              <div class="receipt-dates-box">
+                <div class="r-date-col">
+                  <span class="r-date-lbl" id="sumInTitle">ЗАЕЗД</span>
+                  <strong class="r-date-val" id="sumCheckIn">—</strong>
+                  <span class="r-date-time" id="sumSlotTime">—</span>
+                </div>
+                <div class="r-date-sep" aria-hidden="true">→</div>
+                <div class="r-date-col">
+                  <span class="r-date-lbl" id="sumOutTitle">ВЫЕЗД</span>
+                  <strong class="r-date-val" id="sumCheckOut">—</strong>
+                  <span class="r-date-time" id="sumOutTime">до 12:00</span>
+                </div>
+              </div>
+
+              <div class="receipt-lines">
+                <div class="r-line">
+                  <span>Формат и гости</span>
+                  <strong id="sumGuestsAndNights">—</strong>
+                </div>
+                <div class="r-line">
+                  <span>Базовый тариф</span>
+                  <strong id="sumBasePrice">0 ₽</strong>
+                </div>
+                <div class="r-line">
+                  <span>Дополнения</span>
+                  <strong id="sumAddonsPrice">Без дополнений</strong>
+                </div>
+              </div>
+
+              <div class="receipt-addons-tags is-hidden" id="sumAddonsTags"></div>
+
+              <div class="receipt-total-row">
+                <span>ИТОГО ЗА ОТДЫХ</span>
+                <strong class="receipt-total-num" id="sumTotalPrice">0 ₽</strong>
+              </div>
+
+              <button type="submit" form="bookingForm" class="btn btn-amber btn-block btn-lg" id="submitBookingBtn">
+                Забронировать домик
+              </button>
+
+              <p class="receipt-note">
+                Оплата при заселении или по счёту после подтверждения администратором. Бесплатная отмена за 48 часов до заезда.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Раздел: Как добраться из Самары -->
+    <section id="location" class="section-space section-sage-tint">
+      <div class="container">
+        <div class="location-bento-grid">
+          <div class="location-details-card">
+            <span class="eyebrow-pill">МАРШРУТ ИЗ САМАРЫ</span>
+            <h2 class="section-heading">35 минут по живописному Волжскому шоссе</h2>
+            <p class="loc-lead">
+              База отдыха расположена в сосновом бору посёлка Волжский (Большая Царевщина) на берегу Волги напротив Жигулёвских ворот.
+            </p>
+
+            <div class="loc-items">
+              <div class="loc-row">
+                <span class="loc-key">АДРЕС БАЗЫ ОТДЫХА</span>
+                <strong>Самарская обл., Красноярский р-н, п. Волжский, ул. Лесной берег, 14</strong>
+                <span>Охраняемая парковка на территории включена для всех гостей.</span>
+              </div>
+
+              <div class="loc-row">
+                <span class="loc-key">НА АВТОМОБИЛЕ ИЛИ ТАКСИ</span>
+                <strong>По Волжскому и Красноглинскому шоссе через мост р. Сок</strong>
+                <span>Асфальтированный подъезд прямо до ворот эко-парка в любое время года.</span>
+              </div>
+
+              <div class="loc-row">
+                <span class="loc-key">РЕСЕПШН И БРОНИРОВАНИЕ</span>
+                <strong><a href="tel:+78462551490">+7 (846) 255-14-90</a> · info@hvoja-ples.local</strong>
+                <span>Круглосуточная встреча гостей при позднем заезде.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="location-map-bento" aria-label="Карта маршрута из Самары до базы отдыха ХВОЯ & ПЛЁС">
+            <div class="map-top-strip">
+              <span>КАРТА МАРШРУТА · САМАРА → П. ВОЛЖСКИЙ</span>
+              <span>~28 КМ ОТ САМАРЫ</span>
+            </div>
+            <svg viewBox="0 0 560 390" class="volga-map-svg" role="img" aria-label="Схема проезда из Самары в п. Волжский на берегу Волги">
+              <rect width="560" height="390" fill="#E9F0EB" />
+
+              <!-- Река Волга (изгиб у Жигулёвских ворот) и устье реки Сок -->
+              <path d="M 0 190 Q 170 155 290 105 Q 400 60 560 45 L 560 0 L 0 0 Z" fill="#C9DDD6" />
+              <path d="M 298 102 Q 350 150 430 165 Q 500 175 560 170 L 560 192 Q 495 196 422 184 Q 338 168 275 112 Z" fill="#C9DDD6" />
+
+              <!-- Лесные массивы Жигулей и Царевщины -->
+              <path d="M 20 35 Q 130 25 220 68 Q 140 95 20 110 Z" fill="#D5E3D8" stroke="#B6CCBC" stroke-width="1" />
+              <text x="48" y="68" fill="#2A4D3E" font-size="11" font-weight="bold" font-family="sans-serif">ЖИГУЛЁВСКИЕ ГОРЫ (г. Тип-Тяв)</text>
+
+              <text x="155" y="135" fill="#466E60" font-size="11" font-weight="bold" font-family="monospace" letter-spacing="2">РЕКА ВОЛГА</text>
+              <text x="435" y="160" fill="#466E60" font-size="10" font-family="monospace">Р. СОК</text>
+
+              <!-- Трасса из Самары (Волжское / Красноглинское шоссе) -->
+              <path d="M 165 375 Q 250 315 315 245 Q 355 198 352 150 Q 350 122 332 104" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" />
+              <path d="M 165 375 Q 250 315 315 245 Q 355 198 352 150 Q 350 122 332 104" fill="none" stroke="#D27D3E" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round" />
+
+              <!-- Отметка г. Самара внизу -->
+              <circle cx="185" cy="356" r="8" fill="#132A21" />
+              <rect x="202" y="340" width="142" height="30" rx="15" fill="#FFFFFF" stroke="#C8D6CC" />
+              <text x="220" y="359" fill="#132A21" font-size="11" font-weight="bold" font-family="sans-serif">г. САМАРА (центр)</text>
+
+              <!-- Отметка Красная Глинка / мост через Сок -->
+              <circle cx="332" cy="222" r="5" fill="#5D7D6E" />
+              <text x="346" y="226" fill="#446153" font-size="10.5" font-family="sans-serif">п. Управленческий · Волжское ш.</text>
+
+              <!-- Пины базы отдыха ХВОЯ & ПЛЁС (п. Волжский, берег Волги) -->
+              <circle cx="332" cy="104" r="22" fill="#D27D3E" opacity="0.22" />
+              <circle cx="332" cy="104" r="10" fill="#D27D3E" stroke="#FFFFFF" stroke-width="2.5" />
+
+              <rect x="246" y="42" width="236" height="44" rx="14" fill="#132A21" />
+              <text x="264" y="61" fill="#FAFDFB" font-size="11.5" font-weight="bold" font-family="sans-serif">ХВОЯ &amp; ПЛЁС · п. Волжский</text>
+              <text x="264" y="76" fill="#C4D8CD" font-size="9.5" font-family="monospace">Лесной берег, 14 · 1-я линия Волги</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-capsule">
+      <div>
+        <strong class="footer-brand">ХВОЯ &amp; ПЛЁС — ЗАГОРОДНАЯ БАЗА ОТДЫХА</strong>
+        <p class="footer-sub">© 2026 Самарская область, п. Волжский, Лесной берег, 14 · Демонстрационный сайт</p>
+      </div>
+      <div class="footer-contacts">
+        <span>Заезд 15:00 · Выезд 12:00 (SAMT)</span>
+        <a href="tel:+78462551490">+7 (846) 255-14-90</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Выдвижная панель «Мои брони» -->
+  <div class="drawer-backdrop is-hidden" id="bookingsDrawerBackdrop"></div>
+  <aside class="bookings-drawer is-hidden" id="bookingsDrawer" aria-labelledby="drawerTitle" aria-modal="true" role="dialog">
+    <div class="drawer-head">
+      <div>
+        <span class="drawer-kicker">КАБИНЕТ ГОСТЯ · ХВОЯ &amp; ПЛЁС</span>
+        <h2 class="drawer-title" id="drawerTitle">Мои бронирования</h2>
+      </div>
+      <button type="button" class="drawer-close-btn" id="closeBookingsDrawerBtn" aria-label="Закрыть панель">✕</button>
+    </div>
+
+    <div class="drawer-body" id="bookingsDrawerList">
+      <!-- Список активных броней -->
+    </div>
+
+    <div class="drawer-foot">
+      <button type="button" class="btn btn-forest btn-block" id="drawerGoBookBtn">Забронировать ещё</button>
+    </div>
+  </aside>
+
+  <script src="./app.js"></script>
+</body>
+</html>
